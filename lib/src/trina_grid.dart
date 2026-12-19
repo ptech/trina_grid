@@ -1102,7 +1102,7 @@ class TrinaGridLayoutDelegate extends MultiChildLayoutDelegate {
         BoxConstraints.loose(size),
       );
 
-      final double posX = isLTR ? size.width - s.width + gridBorderWidth : 0;
+      final double posX = isLTR ? size.width - s.width : 0;
 
       positionChild(
         _StackName.rightFrozenColumns,
@@ -1281,7 +1281,7 @@ class TrinaGridLayoutDelegate extends MultiChildLayoutDelegate {
         BoxConstraints.loose(Size(offset, size.height)),
       );
 
-      final double posX = isLTR ? size.width - s.width + gridBorderWidth : 0;
+      final double posX = isLTR ? size.width - s.width : 0;
 
       positionChild(
         _StackName.rightFrozenColumnFooters,
